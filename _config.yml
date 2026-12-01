@@ -22,6 +22,9 @@ github_username: ElectricianKang
 minimal_mistakes_skin: "air"
 search: true
 
+url: "https://electriciankang.github.io"
+baseurl: "/electrician-notes"
+
 # Build settings
 markdown: kramdown
 remote_theme: "mmistakes/minimal-mistakes"
