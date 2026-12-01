@@ -1,56 +1,63 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your whole blog, values
-# which you are expected to set up once and rarely edit after that. If you find
-# yourself editing this file very often, consider using Jekyll's data files
-# feature for the data you need to update frequently.
-#
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# 'bundle exec jekyll serve'. If you change this file, please restart the server process.
 
-# Site settings
-# These are used to personalize your new site. If you look in the HTML files,
-# you will see them accessed via {{ site.title }}, {{ site.email }}, and so on.
-# You can create any custom variable you would like, and they will be accessible
-# in the templates via {{ site.myvariable }}.
+# ==========================================
+# Electrician Study Notes
+# Jekyll + Minimal Mistakes
+# ==========================================
+
+# Site Information
 title: "Electrician Study Notes"
+subtitle: "My Electrical Apprenticeship Journey"
+name: "Electrician Kang"
 
-email:
-description: "Electrical theory, wiring, tools and apprenticeship study notes in Australia"
-twitter_username: username
-github_username: ElectricianKang
-minimal_mistakes_skin: "air"
-search: true
+description: >-
+  Electrical theory, wiring, tools, safety,
+  and apprenticeship study notes in Australia.
+  Documenting my journey to becoming a licensed electrician.
 
 url: "https://electriciankang.github.io"
 baseurl: "/electrician-notes"
+repository: "ElectricianKang/electrician-notes"
 
-# Build settings
-markdown: kramdown
-remote_theme: "mmistakes/minimal-mistakes"
-# Outputting
-permalink: /:categories/:title/
-paginate: 5 # amount of posts to show
-paginate_path: /page:num/
-timezone: "Australia/Perth"
 locale: "en-AU"
+timezone: "Australia/Perth"
 
-include:
-  - _pages
+# ==========================================
+# Theme
+# ==========================================
 
-# Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
-# exclude:
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+remote_theme: "mmistakes/minimal-mistakes"
 
-# Plugins (previously gems:)
+minimal_mistakes_skin: "air"
+
+# Site Features
+search: true
+breadcrumbs: true
+words_per_minute: 200
+
+# ==========================================
+# Markdown
+# ==========================================
+
+markdown: kramdown
+highlighter: rouge
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+# ==========================================
+# Permalinks & Pagination
+# ==========================================
+
+permalink: /:categories/:title/
+
+paginate: 9
+paginate_path: /page:num/
+
+# ==========================================
+# Plugins
+# ==========================================
+
 plugins:
   - jekyll-paginate
   - jekyll-sitemap
@@ -59,38 +66,42 @@ plugins:
   - jemoji
   - jekyll-include-cache
 
+# ==========================================
+# Author
+# ==========================================
+
 author:
-  name   : "First Lastname"
-  avatar : "/assets/images/bio-photo.jpg"
-  bio    : "My awesome biography constrained to a sentence or two goes here."
+  name: "Electrician Kang"
+  bio: >-
+    Studying electrical theory and practical
+    skills in Western Australia.
+    Sharing my journey towards becoming
+    a qualified electrician.
+
+  location: "Perth, Western Australia"
+
   links:
-    - label: "Website"
-      icon: "fas fa-fw fa-link"
-      url: "https://electriciankang.github.io"
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://instagram.com/"
+      url: "https://github.com/ElectricianKang"
+
+# ==========================================
+# Footer
+# ==========================================
 
 footer:
   links:
-    - label: "Twitter"
-      icon: "fab fa-fw fa-twitter-square"
-      url: "https://twitter.com/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://instagram.com/"
+      url: "https://github.com/ElectricianKang"
 
+# ==========================================
+# Default Layouts
+# ==========================================
 
 defaults:
+
+  # Blog Posts
   - scope:
       path: ""
       type: posts
@@ -104,18 +115,51 @@ defaults:
       toc: true
       toc_sticky: true
       toc_label: "Contents"
+      show_date: true
 
+  # Pages
   - scope:
-      path: "_pages"
+      path: ""
       type: pages
     values:
       layout: single
       author_profile: false
 
+# ==========================================
+# Category & Tag Archives
+# ==========================================
 
 category_archive:
   type: liquid
   path: /categories/
+
 tag_archive:
   type: liquid
   path: /tags/
+
+# ==========================================
+# Collections
+# ==========================================
+
+collections:
+  notes:
+    output: true
+    permalink: /notes/:path/
+
+# ==========================================
+# Include
+# ==========================================
+
+include:
+  - _pages
+
+# ==========================================
+# Exclude
+# ==========================================
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - README.md
