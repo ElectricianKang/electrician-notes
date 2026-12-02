@@ -1,3 +1,4 @@
+
 ---
 layout: archive
 title: "⚡ Electrical Theory"
@@ -15,48 +16,35 @@ to circuits, AC/DC and electrical safety.
 - [AC & DC](#ac-dc)
 - [Safety & Protection](#safety-protection)
 
----
+<div class="theory-topics">
 
-<h2 id="electrical-basics">Electrical Basics</h2>
+{% assign topics = "basics|Electrical Basics|Voltage, Current & Resistance,circuits|Circuit Theory|Ohm's Law, Series & Parallel Circuits,ac-dc|AC & DC|Alternating & Direct Current,safety|Safety & Protection|Earthing, RCDs & Circuit Protection" | split: "," %}
 
-{% assign posts = site.categories['electrical-theory'] | where_exp: "post", "post.tags contains 'basics'" %}
+{% for topic in topics %}
+  {% assign parts = topic | split: "|" %}
+  {% assign tag = parts[0] %}
+  {% assign heading = parts[1] %}
+  {% assign description = parts[2] %}
 
-{% for post in posts %}
-  {% include archive-single.html type="list" %}
+  <section class="theory-section" id="{% if tag == 'basics' %}electrical-basics{% elsif tag == 'circuits' %}circuit-theory{% elsif tag == 'ac-dc' %}ac-dc{% else %}safety-protection{% endif %}">
+
+    <div class="theory-heading">
+      <h2>{{ forloop.index | prepend: '0' }} — {{ heading }}</h2>
+      <p>{{ description }}</p>
+    </div>
+
+    {% assign topic_posts = site.categories['electrical-theory'] | where_exp: "post", "post.tags contains tag" %}
+
+    <ul class="theory-post-list">
+      {% for post in topic_posts %}
+        <li>
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          <span>{{ post.date | date: "%d %b %Y" }}</span>
+        </li>
+      {% endfor %}
+    </ul>
+
+  </section>
 {% endfor %}
 
-<h2 id="circuit-theory">Circuit Theory</h2>
-
-{% assign posts = site.categories['electrical-theory'] | where_exp: "post", "post.tags contains 'circuits'" %}
-
-{% for post in posts %}
-  {% include archive-single.html type="list" %}
-{% endfor %}
-
-<h2 id="ac-dc">AC & DC</h2>
-
-{% assign posts = site.categories['electrical-theory'] | where_exp: "post", "post.tags contains 'ac-dc'" %}
-
-{% for post in posts %}
-  {% include archive-single.html type="list" %}
-{% endfor %}
-
-<h2 id="safety-protection">Safety & Protection</h2>
-
-{% assign posts = site.categories['electrical-theory'] | where_exp: "post", "post.tags contains 'safety'" %}
-
-{% for post in posts %}
-  {% include archive-single.html type="list" %}
-{% endfor %}
-
----
-
-## All Electrical Theory Posts
-
-{% assign posts = site.categories['electrical-theory'] %}
-
-<div class="entries-grid">
-{% for post in posts %}
-  {% include archive-single.html type="grid" %}
-{% endfor %}
 </div>
