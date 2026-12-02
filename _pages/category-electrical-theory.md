@@ -1,19 +1,27 @@
 ---
 layout: archive
-title: "Electrical Theory"
+title: ""
 permalink: /categories/electrical-theory/
 author_profile: false
 ---
 
-Explore electrical theory, from basic principles
-to circuits, AC/DC and electrical safety.
+<div class="theory-hero" style="background:#122d4f; color:#ffffff; padding:32px; border-radius:10px; margin-bottom:36px;">
 
-## Browse Topics
+  <h1 style="color:#ffffff; margin:0 0 12px; border:0;">
+    ⚡ Electrical Theory
+  </h1>
 
-- [Electrical Basics](#electrical-basics)
-- [Circuit Theory](#circuit-theory)
-- [AC & DC](#ac-dc)
-- [Safety & Protection](#safety-protection)
+  <p style="color:#d5e3f2; margin:0 0 16px;">
+    Understanding the principles behind electricity,
+    from fundamental concepts to circuits and
+    electrical safety.
+  </p>
+
+  <span style="display:inline-block; background:#294a6e; color:#ffffff; padding:5px 12px; border-radius:20px; font-size:0.75rem;">
+    4 TOPICS
+  </span>
+
+</div>
 
 <div class="theory-topics">
 
