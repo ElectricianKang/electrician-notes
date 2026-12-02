@@ -71,14 +71,13 @@ plugins:
 
 author:
   name: "Electrician Kang"
+  avatar: "/assets/images/electrician-avatar.png"
 
   bio: >-
-    Aspiring Electrician in Western Australia.
-    Studying electrical theory, practical skills
-    and preparing for an electrical apprenticeship.
-    Sharing my learning journey and experiences.
+    Aspiring Electrician.
+    My journey into the electrical trade.
 
-  location: "Perth, Western Australia"
+  location: "Perth, Australia"
 
   links:
     - label: "GitHub"
