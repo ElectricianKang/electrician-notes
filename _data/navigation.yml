@@ -14,3 +14,6 @@ main:
 
   - title: "My Journal"
     url: /categories/journal/
+
+  - title: "Glossary"
+    url: /glossary/
