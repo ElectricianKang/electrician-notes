@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "⚡ Electrical Theory"
+title: "Electrical Theory"
 permalink: /categories/electrical-theory/
 author_profile: false
 ---
@@ -17,9 +17,10 @@ to circuits, AC/DC and electrical safety.
 
 <div class="theory-topics">
 
-{% assign topics = "basics|Electrical Basics|Voltage, Current & Resistance,circuits|Circuit Theory|Ohm's Law, Series & Parallel Circuits,ac-dc|AC & DC|Alternating & Direct Current,safety|Safety & Protection|Earthing, RCDs & Circuit Protection" | split: "," %}
+{% assign topics = "basics|Electrical Basics|Voltage, Current & Resistance;circuits|Circuit Theory|Ohm's Law, Series & Parallel Circuits;ac-dc|AC & DC|Alternating & Direct Current;safety|Safety & Protection|Earthing, RCDs & Circuit Protection" | split: ";" %}
 
 {% for topic in topics %}
+
   {% assign parts = topic | split: "|" %}
   {% assign tag = parts[0] %}
   {% assign heading = parts[1] %}
@@ -44,6 +45,7 @@ to circuits, AC/DC and electrical safety.
     </ul>
 
   </section>
+
 {% endfor %}
 
 </div>
