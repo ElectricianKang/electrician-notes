@@ -19,6 +19,57 @@ classes: wide
 }
 
 /* =====================================
+   Author Profile
+===================================== */
+
+.sidebar .h-card {
+  text-align: center;
+}
+
+.sidebar .author__avatar {
+  display: block !important;
+  float: none !important;
+  width: 150px !important;
+  height: 150px !important;
+  margin: 0 auto 20px !important;
+}
+
+.sidebar .author__avatar img {
+  display: block;
+  width: 150px !important;
+  height: 150px !important;
+  max-width: none !important;
+  border-radius: 50%;
+  object-fit: cover;
+  border: none;
+}
+
+.sidebar .author__content {
+  text-align: center;
+}
+
+.sidebar .author__name {
+  font-size: 1.15rem;
+  color: #202936;
+  margin-bottom: 10px;
+}
+
+.sidebar .author__bio {
+  font-size: 0.85rem;
+  color: #66717e;
+  line-height: 1.6;
+}
+
+.sidebar .author__urls-wrapper {
+  text-align: center;
+}
+
+.sidebar .author__urls {
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+/* =====================================
    Introduction
 ===================================== */
 
@@ -133,57 +184,21 @@ classes: wide
 }
 
 /* =====================================
-   Author Profile
-===================================== */
-
-.sidebar .author__avatar {
-  display: block;
-  margin: 0 auto 14px;
-  float: none;
-}
-
-.sidebar .author__avatar img {
-  width: 100px;
-  height: 100px;
-  max-width: none;
-  border-radius: 50%;
-  object-fit: cover;
-  border: none;
-}
-
-.sidebar .author__content {
-  text-align: center;
-}
-
-.sidebar .author__name {
-  font-size: 1.1rem;
-  color: #202936;
-  margin-bottom: 8px;
-}
-
-.sidebar .author__bio {
-  font-size: 0.85rem;
-  color: #66717e;
-  line-height: 1.6;
-}
-
-.sidebar .author__urls-wrapper {
-  text-align: center;
-}
-
-.sidebar .author__urls {
-  font-size: 0.8rem;
-}
-
-/* =====================================
    Responsive
 ===================================== */
 
 @media (max-width: 1024px) {
-  .sidebar .author__avatar img {
-    width: 75px;
-    height: 75px;
+
+  .sidebar .author__avatar {
+    width: 110px !important;
+    height: 110px !important;
   }
+
+  .sidebar .author__avatar img {
+    width: 110px !important;
+    height: 110px !important;
+  }
+
 }
 
 @media (max-width: 650px) {
