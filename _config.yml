@@ -1,4 +1,3 @@
-
 # ==========================================
 # Electrician Study Notes
 # Jekyll + Minimal Mistakes
@@ -67,16 +66,17 @@ plugins:
   - jekyll-include-cache
 
 # ==========================================
-# Author
+# Author Profile
 # ==========================================
 
 author:
   name: "Electrician Kang"
+
   bio: >-
-    Studying electrical theory and practical
-    skills in Western Australia.
-    Sharing my journey towards becoming
-    a qualified electrician.
+    Aspiring Electrician in Western Australia.
+    Studying electrical theory, practical skills
+    and preparing for an electrical apprenticeship.
+    Sharing my learning journey and experiences.
 
   location: "Perth, Western Australia"
 
