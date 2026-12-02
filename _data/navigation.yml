@@ -1,9 +1,15 @@
 main:
-  - title: "Posts"
-    url: /posts/
-  - title: "Categories"
-    url: /categories/
-  - title: "Tags"
-    url: /tags/
-  - title: "About"
-    url: /about/
+  - title: "Home"
+    url: /
+
+  - title: "Theory"
+    url: /categories/electrical-theory/
+
+  - title: "Wiring"
+    url: /categories/wiring/
+
+  - title: "Tools"
+    url: /categories/tools/
+
+  - title: "CET Notes"
+    url: /categories/cet-notes/
