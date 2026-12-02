@@ -1,15 +1,16 @@
+
 main:
   - title: "Home"
     url: /
 
-  - title: "Theory"
+  - title: "Electrical Theory"
     url: /categories/electrical-theory/
 
-  - title: "Wiring"
-    url: /categories/wiring/
+  - title: "Practical"
+    url: /categories/practical/
 
   - title: "Tools"
     url: /categories/tools/
 
-  - title: "CET Notes"
-    url: /categories/cet-notes/
+  - title: "My Journal"
+    url: /categories/journal/
