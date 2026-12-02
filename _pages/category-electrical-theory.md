@@ -1,4 +1,3 @@
-
 ---
 title: "Electrical Theory"
 layout: archive
