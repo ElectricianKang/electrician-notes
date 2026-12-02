@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Electrical Theory"
+title: ""
 permalink: /categories/electrical-theory/
 author_profile: false
 classes: wide
