@@ -1,19 +1,19 @@
 - term: "RCD"
   full: "Residual Current Device"
-  meaning: "누전 전류를 감지하여 회로를 차단하는 보호장치."
+  meaning: "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
   category: "Protection"
 
 - term: "MEN"
   full: "Multiple Earthed Neutral"
-  meaning: "호주 전기 설비에서 사용하는 중성선 다중 접지 방식."
+  meaning: "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
   category: "Earthing"
 
 - term: "TPS"
   full: "Thermoplastic Sheathed Cable"
-  meaning: "호주 주택 고정 배선에 널리 사용되는 케이블."
+  meaning: "CCCCCCCCCCCCCCCCCCC"
   category: "Cables"
 
 - term: "Rough-in"
   full: "Rough-in"
-  meaning: "벽이나 천장을 마감하기 전에 케이블과 배선 설비를 설치하는 작업."
+  meaning: "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDDD"
   category: "Practical"
