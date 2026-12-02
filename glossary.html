@@ -8,11 +8,7 @@ classes: wide
 <p>Electrical terms and definitions from my studies.</p>
 
 <style>
-/* Wider glossary page */
-.glossary-page {
-  width: 100%;
-}
-
+/* Search */
 .glossary-search {
   width: 100%;
   padding: 12px 16px;
@@ -22,13 +18,15 @@ classes: wide
   font-size: 16px;
 }
 
-/* Card grid */
+/* Grid */
 .glossary-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px;
+  align-items: start;
 }
 
+/* Card */
 .glossary-card {
   display: flex;
   flex-direction: column;
@@ -38,6 +36,21 @@ classes: wide
   border-radius: 10px;
   background: #fff;
   overflow-wrap: anywhere;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.glossary-card:hover {
+  border-color: #aaa;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+.glossary-card.expandable {
+  cursor: pointer;
+}
+
+.glossary-card:focus-visible {
+  outline: 2px solid #2478b5;
+  outline-offset: 3px;
 }
 
 .glossary-card h3 {
@@ -52,12 +65,42 @@ classes: wide
   margin-bottom: 12px;
 }
 
+/* Description */
 .glossary-meaning {
   font-size: 15px;
   line-height: 1.7;
-  flex: 1;
+  white-space: pre-line;
 }
 
+.glossary-card:not(.expanded) .glossary-meaning {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+}
+
+/* Expand indicator */
+.glossary-toggle {
+  display: none;
+  margin-top: 10px;
+  color: #2478b5;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.glossary-card.expandable .glossary-toggle {
+  display: block;
+}
+
+.glossary-card.expandable .glossary-toggle::after {
+  content: "Read more ↓";
+}
+
+.glossary-card.expanded .glossary-toggle::after {
+  content: "Show less ↑";
+}
+
+/* Category */
 .glossary-category {
   margin-top: 16px;
   font-size: 12px;
@@ -65,7 +108,7 @@ classes: wide
 }
 
 .glossary-card[hidden] {
-  display: none;
+  display: none !important;
 }
 
 /* Tablet */
@@ -90,6 +133,7 @@ classes: wide
     id="glossary-search"
     class="glossary-search"
     placeholder="Search electrical terms..."
+    aria-label="Search electrical terms"
   >
 
   <div id="glossary-list" class="glossary-grid">
@@ -106,6 +150,8 @@ classes: wide
       <div class="glossary-meaning">
         {{ item.meaning | escape }}
       </div>
+
+      <span class="glossary-toggle" aria-hidden="true"></span>
 
       <div class="glossary-category">
         {{ item.category | escape }}
@@ -137,6 +183,52 @@ document.addEventListener("DOMContentLoaded", function () {
   const cards = [...document.querySelectorAll(".glossary-card")];
   const empty = document.getElementById("glossary-empty");
 
+  function updateExpandable(card) {
+    const description = card.querySelector(".glossary-meaning");
+
+    card.classList.remove("expanded");
+    card.classList.remove("expandable");
+    card.removeAttribute("role");
+    card.removeAttribute("tabindex");
+    card.removeAttribute("aria-expanded");
+
+    const isOverflowing =
+      description.scrollHeight > description.clientHeight + 2;
+
+    if (isOverflowing) {
+      card.classList.add("expandable");
+      card.setAttribute("role", "button");
+      card.setAttribute("tabindex", "0");
+      card.setAttribute("aria-expanded", "false");
+    }
+  }
+
+  function toggleCard(card) {
+    if (!card.classList.contains("expandable")) return;
+
+    const expanded = card.classList.toggle("expanded");
+    card.setAttribute("aria-expanded", String(expanded));
+  }
+
+  cards.forEach(function (card) {
+    card.addEventListener("click", function (event) {
+      if (event.target.closest("a, button, input")) return;
+      toggleCard(card);
+    });
+
+    card.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") {
+        if (!card.classList.contains("expandable")) return;
+        event.preventDefault();
+        toggleCard(card);
+      }
+    });
+  });
+
+  function measureCards() {
+    cards.forEach(updateExpandable);
+  }
+
   search.addEventListener("input", function () {
     const query = search.value.trim().toLowerCase();
     let visible = 0;
@@ -149,5 +241,13 @@ document.addEventListener("DOMContentLoaded", function () {
 
     empty.hidden = visible !== 0;
   });
+
+  window.addEventListener("resize", measureCards);
+
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(measureCards);
+  } else {
+    measureCards();
+  }
 });
 </script>
