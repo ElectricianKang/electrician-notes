@@ -1,0 +1,59 @@
+---
+layout: single
+title: "Electrical Glossary"
+permalink: /glossary/
+---
+
+<p>Electrical terms and definitions from my studies.</p>
+
+<input
+  type="search"
+  id="glossary-search"
+  placeholder="Search electrical terms..."
+  style="width:100%;padding:12px;margin-bottom:20px;"
+>
+
+<div id="glossary-list">
+  {% assign terms = site.data.glossary | sort_natural: "term" %}
+  {% for item in terms %}
+  <div class="glossary-item"
+       style="padding:16px 0;border-bottom:1px solid #ddd;">
+    <h3>{{ item.term | escape }}</h3>
+    <p><strong>{{ item.full | escape }}</strong></p>
+    <p>{{ item.meaning | escape }}</p>
+    <small>{{ item.category | escape }}</small>
+  </div>
+  {% endfor %}
+</div>
+
+<p id="glossary-empty" hidden>No matching terms found.</p>
+
+<p style="margin-top:30px;">
+  <a href="https://github.com/ElectricianKang/electrician-notes/edit/master/_data/glossary.yml"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="btn btn--primary">
+    Edit Glossary on GitHub
+  </a>
+</p>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const search = document.getElementById("glossary-search");
+  const items = [...document.querySelectorAll(".glossary-item")];
+  const empty = document.getElementById("glossary-empty");
+
+  search.addEventListener("input", function () {
+    const query = search.value.trim().toLowerCase();
+    let visible = 0;
+
+    items.forEach(function (item) {
+      const match = item.textContent.toLowerCase().includes(query);
+      item.hidden = !match;
+      if (match) visible++;
+    });
+
+    empty.hidden = visible !== 0;
+  });
+});
+</script>
