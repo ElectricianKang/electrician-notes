@@ -7,6 +7,7 @@ tags:
   - github
   - blogging
   - electrical-journey
+  - reflections
 excerpt: "Testing a new way to publish my electrical study notes directly to GitHub."
 ---
 
