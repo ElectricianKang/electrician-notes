@@ -4,7 +4,7 @@ date: 2026-12-13
 categories:
   - journal
 tags:
-  - self-study
+  - reflections
   - plug-termination
 ---
 
