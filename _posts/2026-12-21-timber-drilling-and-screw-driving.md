@@ -17,13 +17,17 @@ After my first timber drilling practice, I wanted to get more comfortable using 
 
 ## Driving the screws flush
 
-<!-- Video 1 pending: Driving screws. -->
+<video controls playsinline preload="metadata" style="max-width: 100%;">
+  <source src="{{ '/assets/videos/timber-drilling-and-screw-driving/1-driving-screws.mp4' | relative_url }}" type="video/mp4">
+</video>
 
 Driving screws felt easier than it did on my first attempt. I drilled a shallow pilot hole at each screw location and kept the driver aligned with the screw, square to the timber surface. I started slowly so the bit stayed seated in the screw head and then increased the speed once the screw started to bite. If a screw got stuck, I switched to reverse, backed it out and tried again.
 
 ## Drilling a hole through the timber
 
-<!-- Video 2 pending: Drilling through timber. -->
+<video controls playsinline preload="metadata" style="max-width: 100%;">
+  <source src="{{ '/assets/videos/timber-drilling-and-screw-driving/2-drilling-through-timber.mp4' | relative_url }}" type="video/mp4">
+</video>
 
 I wanted a clean hole, so I tried drilling at a steady speed with moderate pressure. A few times, I forgot to switch the drill back to forward after using reverse. The bit spun without cutting properly. Now, if that happens, I check the forward/reverse switch. On my drill, the middle position locks the trigger.
 
