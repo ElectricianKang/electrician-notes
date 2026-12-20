@@ -4,40 +4,15 @@ title: "Calendar"
 permalink: /calendar/
 author_profile: false
 ---
-
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.17/index.global.min.css">
 <style>
-.calendar-shell{max-width:1100px;margin:auto}.calendar-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}.calendar-toolbar button,.calendar-dialog button{border:0;border-radius:7px;padding:9px 13px;cursor:pointer}.calendar-toolbar button,.calendar-dialog button[type=submit]{background:#287caa;color:white}.calendar-toolbar button:disabled{opacity:.5}.calendar-status{font-size:.85rem;color:#626b73;margin:10px 0}.calendar-legend{display:flex;gap:18px;flex-wrap:wrap;font-size:.85rem;margin:10px 0}.calendar-legend span:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:#298c6c;margin-right:6px}.calendar-legend .private:before{background:#b17b3b}.calendar-dialog{border:1px solid #ddd;border-radius:12px;max-width:min(460px,95vw);width:100%;padding:24px}.calendar-dialog::backdrop{background:#0008}.calendar-dialog label{display:block;font-size:.9rem;margin:10px 0}.calendar-dialog input,.calendar-dialog textarea,.calendar-dialog select{width:100%;border:1px solid #bbb;border-radius:6px;padding:8px}.calendar-dialog input[type=checkbox]{width:auto}.calendar-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:16px}.calendar-actions button.secondary{background:#eee;color:#222}.calendar-actions button.danger{background:#b33;color:#fff}.fc .fc-button{font-size:.85rem!important}.calendar-shell .fc{min-height:450px}@media(max-width:600px){.fc .fc-toolbar{flex-direction:column;gap:10px}.fc .fc-toolbar-title{font-size:1.25rem!important}}
+.calendar-shell{max-width:1100px;margin:auto}.calendar-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:15px}.calendar-bar button,.cal-dialog button{border:0;border-radius:7px;background:#267ca4;color:#fff;padding:9px 12px;cursor:pointer}.calendar-bar button:disabled,.cal-dialog button:disabled{opacity:.55}.cal-status{font-size:.85rem;color:#666}.cal-dialog{border:1px solid #ddd;border-radius:12px;padding:22px;width:min(450px,95vw)}.cal-dialog::backdrop{background:#0008}.cal-dialog label{display:block;margin:10px 0;font-size:.9rem}.cal-dialog input,.cal-dialog textarea,.cal-dialog select{width:100%;padding:8px;border:1px solid #aaa;border-radius:5px}.cal-dialog .actions{display:flex;gap:8px;justify-content:flex-end;margin-top:15px}.cal-dialog button.secondary{background:#ddd;color:#222}.cal-dialog button.danger{background:#a33}.cal-legend{font-size:.85rem;margin-bottom:10px}.cal-legend b{color:#298c6c}.cal-legend .private{color:#b17b3b}.fc .fc-toolbar-title{font-size:1.35rem!important}@media(max-width:600px){.fc .fc-toolbar{flex-direction:column;gap:10px}.fc .fc-button{font-size:.75rem!important}}
 </style>
 <div class="calendar-shell">
-  <div class="calendar-toolbar">
-    <div><strong>Electrician Notes Calendar</strong><div id="calendar-status" class="calendar-status" role="status">Loading calendar…</div></div>
-    <div><span id="calendar-user"></span> <button id="calendar-login" type="button" hidden>Admin login</button><button id="calendar-logout" type="button" hidden>Log out</button><button id="calendar-add" type="button" hidden>+ Add event</button></div>
-  </div>
-  <div class="calendar-legend"><span>Public</span><span class="private" id="private-legend" hidden>Private (admin only)</span></div>
-  <div id="electrician-calendar"></div>
+<div class="calendar-bar"><div><strong>Electrician Notes Calendar</strong><div class="cal-status" id="cal-status" role="status">Loading…</div></div><div><button id="cal-login">Admin login</button><button id="cal-logout" hidden>Log out</button><button id="cal-add" hidden>+ Add event</button></div></div>
+<div class="cal-legend"><b>●</b> Public <span id="cal-private-legend" hidden><b class="private">●</b> Private</span></div>
+<div id="electrician-calendar"></div>
 </div>
-<dialog id="calendar-auth-dialog" class="calendar-dialog">
-  <form id="calendar-auth-form">
-    <h3>Administrator login</h3>
-    <label>Email<input id="calendar-email" type="email" autocomplete="username" required></label>
-    <label>Password<input id="calendar-password" type="password" autocomplete="current-password" required></label>
-    <p id="calendar-auth-error" role="alert"></p>
-    <div class="calendar-actions"><button class="secondary" type="button" data-close="calendar-auth-dialog">Cancel</button><button type="submit">Log in</button></div>
-  </form>
-</dialog>
-<dialog id="calendar-event-dialog" class="calendar-dialog">
-  <form id="calendar-event-form">
-    <h3 id="calendar-event-heading">Add event</h3>
-    <label>Title<input id="event-title" maxlength="160" required></label>
-    <label>Start (Perth time)<input id="event-start" type="datetime-local" required></label>
-    <label>End (Perth time)<input id="event-end" type="datetime-local" required></label>
-    <label>Visibility<select id="event-visibility"><option value="public">Public</option><option value="private">Private</option></select></label>
-    <label>Category<input id="event-category" maxlength="60" placeholder="CET, Study, Personal"></label>
-    <label>Description<textarea id="event-description" maxlength="3000" rows="3"></textarea></label>
-    <p id="calendar-event-error" role="alert"></p>
-    <div class="calendar-actions"><button id="calendar-delete" class="danger" type="button" hidden>Delete</button><button class="secondary" type="button" data-close="calendar-event-dialog">Cancel</button><button id="calendar-save" type="submit">Save</button></div>
-  </form>
-</dialog>
+<dialog class="cal-dialog" id="cal-auth-dialog"><form id="cal-auth-form"><h3>Admin login</h3><label>ID<input id="cal-id" autocomplete="username" required></label><label>Password<input id="cal-pass" type="password" autocomplete="current-password" required></label><p id="cal-auth-error" role="alert"></p><div class="actions"><button class="secondary" type="button" data-close="cal-auth-dialog">Cancel</button><button type="submit">Log in</button></div></form></dialog>
+<dialog class="cal-dialog" id="cal-event-dialog"><form id="cal-event-form"><h3 id="cal-event-heading">Add event</h3><label>Title<input id="cal-title" maxlength="160" required></label><label>Start (Perth time)<input id="cal-start" type="datetime-local" required></label><label>End (Perth time)<input id="cal-end" type="datetime-local" required></label><label>Visibility<select id="cal-visibility"><option value="public">Public</option><option value="private">Private</option></select></label><label>Category<input id="cal-category" maxlength="60"></label><label>Description<textarea id="cal-description" rows="3" maxlength="3000"></textarea></label><p id="cal-event-error" role="alert"></p><div class="actions"><button class="danger" id="cal-delete" type="button" hidden>Delete</button><button class="secondary" type="button" data-close="cal-event-dialog">Cancel</button><button id="cal-save" type="submit">Save to GitHub</button></div></form></dialog>
 <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.17/index.global.min.js"></script>
-<script type="module" src="{{ '/assets/js/electrician-calendar.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/electrician-calendar.js' | relative_url }}" defer></script>
