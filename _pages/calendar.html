@@ -29,7 +29,7 @@ author_profile: false
 @media(max-width:650px){.calendar-shell{padding:12px 7px;border-radius:13px}.calendar-bar h2{font-size:1.35rem}.cal-weekdays,.cal-grid{gap:3px}.cal-day{min-height:73px;padding:3px 2px;border-radius:5px}.cal-number{font-size:.7rem}.cal-entry{font-size:.61rem;padding:2px;margin:2px 0}.cal-more{font-size:.58rem}.cal-weekdays span{font-size:.68rem}}
 </style>
 <div class="calendar-shell">
-<div class="calendar-bar"><div><h2 id="cal-month-title">Calendar</h2><div class="cal-subtitle">Electrician Notes Calendar</div></div><div><button id="cal-login">♙ Admin login</button><button id="cal-logout" hidden>Log out</button><button id="cal-add" hidden>+ Add event</button></div></div>
+<div class="calendar-bar"><div><h2 id="cal-month-title">Calendar</h2><div class="cal-subtitle">Electrician Notes Calendar</div></div><div><button id="cal-login">♙ Admin login</button><button id="cal-logout" hidden>Log out</button></div></div>
 <div class="cal-nav"><button id="cal-prev" aria-label="Previous month">‹</button><button id="cal-today">Today</button><button id="cal-next" aria-label="Next month">›</button></div>
 <div id="cal-status" class="cal-status" role="status">Loading…</div>
 <div class="cal-weekdays"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
@@ -37,5 +37,5 @@ author_profile: false
 <div class="cal-legend"><span><i class="cal-dot"></i>Public</span><span id="cal-private-legend" hidden><i class="cal-dot private"></i>Private</span></div>
 </div>
 <dialog class="cal-dialog" id="cal-auth-dialog"><form id="cal-auth-form"><h3>Admin login</h3><label>ID<input id="cal-id" autocomplete="username" required></label><label>Password<input id="cal-pass" type="password" autocomplete="current-password" required></label><p id="cal-auth-error" role="alert"></p><div class="actions"><button class="secondary" type="button" data-close="cal-auth-dialog">Cancel</button><button type="submit">Log in</button></div></form></dialog>
-<dialog class="cal-dialog" id="cal-event-dialog"><form id="cal-event-form"><h3 id="cal-event-heading">Add event</h3><label>Title<input id="cal-title" maxlength="160" required></label><label>Start (Perth time)<input id="cal-start" type="datetime-local" required></label><label>End (Perth time)<input id="cal-end" type="datetime-local" required></label><label>Visibility<select id="cal-visibility"><option value="public">Public</option><option value="private">Private</option></select></label><label>Category<input id="cal-category" maxlength="60"></label><label>Description<textarea id="cal-description" rows="3" maxlength="3000"></textarea></label><p id="cal-event-error" role="alert"></p><div class="actions"><button class="danger" id="cal-delete" type="button" hidden>Delete</button><button class="secondary" type="button" data-close="cal-event-dialog">Cancel</button><button id="cal-save" type="submit">Save to GitHub</button></div></form></dialog>
-<script src="{{ '/assets/js/electrician-calendar.js' | relative_url }}" defer></script>
+
+<script src="{{ '/assets/js/electrician-calendar.js' | relative_url }}?v=20261220-grid2" defer></script>
