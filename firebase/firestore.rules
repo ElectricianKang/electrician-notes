@@ -1,0 +1,34 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isAdmin() {
+      return request.auth != null
+        && request.auth.uid == "REPLACE_WITH_ADMIN_UID";
+    }
+    function validEvent() {
+      return request.resource.data.keys().hasOnly([
+        'title','start','end','allDay','category','description','visibility'
+      ])
+      && request.resource.data.keys().hasAll(['title','start','end','allDay','visibility'])
+      && request.resource.data.title is string
+      && request.resource.data.title.size() > 0
+      && request.resource.data.title.size() <= 160
+      && request.resource.data.start is timestamp
+      && request.resource.data.end is timestamp
+      && request.resource.data.end > request.resource.data.start
+      && request.resource.data.allDay is bool
+      && request.resource.data.visibility in ['public','private']
+      && (!('category' in request.resource.data) || (request.resource.data.category is string && request.resource.data.category.size() <= 60))
+      && (!('description' in request.resource.data) || (request.resource.data.description is string && request.resource.data.description.size() <= 3000));
+    }
+    match /publicEvents/{eventId} {
+      allow read: if true;
+      allow create, update: if isAdmin() && validEvent() && request.resource.data.visibility == 'public';
+      allow delete: if isAdmin();
+    }
+    match /privateEvents/{eventId} {
+      allow read, delete: if isAdmin();
+      allow create, update: if isAdmin() && validEvent() && request.resource.data.visibility == 'private';
+    }
+  }
+}
