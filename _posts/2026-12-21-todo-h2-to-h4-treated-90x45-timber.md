@@ -16,6 +16,8 @@ When I was choosing 90 × 45 mm timber for my practice frame, I noticed that the
 | **H5** | Severe ground-contact conditions or freshwater exposure, including applications where durability is especially important | Insects and severe decay | Timber foundation piles, house stumps, building poles and some retaining wall timbers |
 | **H6** | Prolonged exposure to seawater | Marine wood borers and severe decay | Marine piles, jetty bracing and other timber components exposed to seawater |
 
+![Six examples of timber use: H1 indoor furniture, H2 indoor wall framing, H3 raised decking boards, H4 fence posts in soil, H5 house foundation piles, and H6 marine jetty piles.]({{ '/assets/images/2026-12-21-timber-treatment-grades/timber-treatment-grades-h1-to-h6.webp' | relative_url }})
+
 ## What Changes Between Grades?
 
 - **H1 to H2 — Termite protection.** Both are for dry, sheltered areas. H2 adds protection against termites.
@@ -33,5 +35,3 @@ Timber decay, also called **wood rot**, happens when fungi break down the wood. 
 For my **90 × 45 mm practice frame**, I’d use **H2** in a dry garage. If I kept it outside on raised supports so it could dry after rain, I’d use **H3**. If the bottom plate sat directly on soil, I’d use **H4** for that piece.
 
 [WoodSolutions — Preservative Treatments and Use Classes](https://www.woodsolutions.com.au/publications/preservative-treatments-and-use-classes)
-
-![Six examples of timber use: H1 indoor furniture, H2 indoor wall framing, H3 raised decking boards, H4 fence posts in soil, H5 house foundation piles, and H6 marine jetty piles.]({{ '/assets/images/2026-12-21-timber-treatment-grades/timber-treatment-grades-h1-to-h6.webp' | relative_url }})
