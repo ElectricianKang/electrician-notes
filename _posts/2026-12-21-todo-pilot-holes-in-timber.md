@@ -26,3 +26,11 @@ If the bit is too large, the threads may have too little timber to grip and the 
 ![Photo 3. A screw driven into the face of the timber close to its cut end.]({{ '/assets/images/2026-12-21-pilot-holes-in-timber/03-screw-near-timber-end.webp' | relative_url }})
 
 Before drilling, I mark the centre of the hole, line up the tip of the bit with the mark and start slowly so the bit stays on the mark.
+
+## Using a clearance hole to pull two boards together
+
+When I join two pieces of timber with a fully threaded screw, a small pilot hole through both pieces can still leave a gap. If the screw threads grip the top piece before it is tight against the bottom piece, the screw can hold the two pieces apart.
+
+To help the screw pull the pieces together, I drill a clearance hole through the top piece and a smaller pilot hole in the bottom piece. The clearance hole is wide enough for the threads to pass freely. As I tighten the screw, the threads grip the bottom piece and the screw head pulls the top piece tight against it.
+
+![Photo 4. Without a clearance hole, a gap can remain. With a clearance hole in the top piece, the screw pulls the two pieces together.]({{ '/assets/images/2026-12-21-pilot-holes-in-timber/04-clearance-hole-comparison.webp' | relative_url }})
