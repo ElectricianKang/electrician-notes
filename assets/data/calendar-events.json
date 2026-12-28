@@ -16,5 +16,59 @@
     "visibility": "private",
     "category": "Personal",
     "description": "Family gathering."
+  },
+  {
+    "id": "family-gathering-zen-2026-12-25",
+    "title": "가족모임 with Zen",
+    "start": "2026-12-25T10:00:00+08:00",
+    "end": "2026-12-25T10:00:00+08:00",
+    "visibility": "private",
+    "category": "Personal",
+    "description": ""
+  },
+  {
+    "id": "family-gathering-yongjae-2026-12-26",
+    "title": "가족모임 with 정용재",
+    "start": "2026-12-26T17:30:00+08:00",
+    "end": "2026-12-26T17:30:00+08:00",
+    "visibility": "private",
+    "category": "Personal",
+    "description": ""
+  },
+  {
+    "id": "family-gathering-zen-2026-12-27",
+    "title": "가족모임 with Zen",
+    "start": "2026-12-27T10:00:00+08:00",
+    "end": "2026-12-27T10:00:00+08:00",
+    "visibility": "private",
+    "category": "Personal",
+    "description": ""
+  },
+  {
+    "id": "family-brunch-yeowoon-2026-12-28",
+    "title": "가족브런치 with 여운",
+    "start": "2026-12-28T12:30:00+08:00",
+    "end": "2026-12-28T12:30:00+08:00",
+    "visibility": "private",
+    "category": "Personal",
+    "description": ""
+  },
+  {
+    "id": "beach-zen-2026-12-29",
+    "title": "해변 with Zen",
+    "start": "2026-12-29T10:30:00+08:00",
+    "end": "2026-12-29T10:30:00+08:00",
+    "visibility": "private",
+    "category": "Personal",
+    "description": ""
+  },
+  {
+    "id": "camping-yeowoon-family-2026-12-30",
+    "title": "캠핑 with 여운가족",
+    "start": "2026-12-30T00:00:00+08:00",
+    "end": "2026-12-31T23:59:59+08:00",
+    "visibility": "private",
+    "category": "Personal",
+    "description": ""
   }
 ]
