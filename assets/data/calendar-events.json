@@ -1,14 +1,5 @@
 [
   {
-    "id": "cet-induction-2027-01-18",
-    "title": "CET Induction",
-    "start": "2027-01-18T00:00:00+08:00",
-    "end": "2027-01-18T23:59:59+08:00",
-    "visibility": "public",
-    "category": "CET",
-    "description": "CET induction day."
-  },
-  {
     "id": "family-gathering-2026-12-23",
     "title": "Family Gathering",
     "start": "2026-12-23T00:00:00+08:00",
@@ -70,5 +61,167 @@
     "visibility": "private",
     "category": "Personal",
     "description": ""
+  },
+  {
+    "id": "cet-induction-2027-01-18",
+    "title": "CET Induction",
+    "start": "2027-01-18T08:00:00+08:00",
+    "end": "2027-01-18T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: INDUCT\nClass: NDUCT/JA27PA1\nDelivery type: Block\nCensus date: 2027-01-18"
+  },
+  {
+    "id": "cet-ueecd0007-2027-01-20",
+    "title": "CET – UEECD0007",
+    "start": "2027-01-20T08:00:00+08:00",
+    "end": "2027-01-22T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: UEECD0007\nClass: D0007/JA27PA1\nDelivery type: Block\nCensus date: 2027-01-20\nScheduled block date range; individual attendance days may vary."
+  },
+  {
+    "id": "cet-ueecd0038-2027-01-25",
+    "title": "CET – UEECD0038",
+    "start": "2027-01-25T08:00:00+08:00",
+    "end": "2027-02-01T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: UEECD0038\nClass: D0038/JA27PA1\nDelivery type: Block\nCensus date: 2027-01-27\nScheduled block date range; individual attendance days may vary."
+  },
+  {
+    "id": "cet-ueecd0034-2027-02-02",
+    "title": "CET – UEECD0034",
+    "start": "2027-02-02T08:00:00+08:00",
+    "end": "2027-02-08T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: UEECD0034\nClass: D0034/JA27PA1\nDelivery type: Block\nCensus date: 2027-02-02\nScheduled block date range; individual attendance days may vary."
+  },
+  {
+    "id": "cet-cluster-cd19-cd34-2027-02-02",
+    "title": "CET – Cluster CD19 & CD34",
+    "start": "2027-02-02T08:00:00+08:00",
+    "end": "2027-02-08T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: Cluster CD19 & CD34\nClass: CD34/JA27PA1\nDelivery type: Block\nCensus date: 2027-02-02\nScheduled block date range; individual attendance days may vary."
+  },
+  {
+    "id": "cet-ueecd0019-2027-02-02",
+    "title": "CET – UEECD0019",
+    "start": "2027-02-02T08:00:00+08:00",
+    "end": "2027-02-08T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: UEECD0019\nClass: D0019/JA27PA1\nDelivery type: Block\nCensus date: 2027-02-02\nScheduled block date range; individual attendance days may vary."
+  },
+  {
+    "id": "cet-ueecd0020-2027-02-09",
+    "title": "CET – UEECD0020",
+    "start": "2027-02-09T08:00:00+08:00",
+    "end": "2027-02-10T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: UEECD0020\nClass: D0020/JA27PA1\nDelivery type: Block\nCensus date: 2027-02-09\nScheduled block date range; individual attendance days may vary."
+  },
+  {
+    "id": "cet-ueecd0046-2027-02-11",
+    "title": "CET – UEECD0046",
+    "start": "2027-02-11T08:00:00+08:00",
+    "end": "2027-02-17T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: UEECD0046\nClass: D0046/JA27PA1\nDelivery type: Block\nCensus date: 2027-02-12\nScheduled block date range; individual attendance days may vary."
+  },
+  {
+    "id": "cet-ueecd0052-2027-02-18",
+    "title": "CET – UEECD0052",
+    "start": "2027-02-18T08:00:00+08:00",
+    "end": "2027-02-22T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: UEECD0052\nClass: D0052/JA27PA1\nDelivery type: Block\nCensus date: 2027-02-18\nScheduled block date range; individual attendance days may vary."
+  },
+  {
+    "id": "cet-ueecd0009-2027-02-23",
+    "title": "CET – UEECD0009",
+    "start": "2027-02-23T08:00:00+08:00",
+    "end": "2027-02-25T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: UEECD0009\nClass: D0009/JA27PA1\nDelivery type: Block\nCensus date: 2027-02-23\nScheduled block date range; individual attendance days may vary."
+  },
+  {
+    "id": "cet-ueecd0021-2027-02-26",
+    "title": "CET – UEECD0021",
+    "start": "2027-02-26T08:00:00+08:00",
+    "end": "2027-03-02T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: UEECD0021\nClass: D0021/JA27PA1\nDelivery type: Block\nCensus date: 2027-02-26\nScheduled block date range; individual attendance days may vary."
+  },
+  {
+    "id": "cet-ueeas0004-2027-03-03",
+    "title": "CET – UEEAS0004",
+    "start": "2027-03-03T08:00:00+08:00",
+    "end": "2027-03-05T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: UEEAS0004\nClass: S0004/JA27PA1\nDelivery type: Block\nCensus date: 2027-03-03\nScheduled block date range; individual attendance days may vary."
+  },
+  {
+    "id": "cet-aw866-2027-03-08",
+    "title": "CET – AW866",
+    "start": "2027-03-08T08:00:00+08:00",
+    "end": "2027-04-09T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: AW866\nClass: AW866/JA27PA1\nDelivery type: Block\nCensus date: 2027-04-07\nScheduled block date range; individual attendance days may vary."
+  },
+  {
+    "id": "cet-aw867-2027-03-08",
+    "title": "CET – AW867",
+    "start": "2027-03-08T08:00:00+08:00",
+    "end": "2027-04-09T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: AW867\nClass: AW867/JA27PA1\nDelivery type: Block\nCensus date: 2027-04-08\nScheduled block date range; individual attendance days may vary."
+  },
+  {
+    "id": "cet-aw868-2027-03-08",
+    "title": "CET – AW868",
+    "start": "2027-03-08T08:00:00+08:00",
+    "end": "2027-04-09T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: AW868\nClass: AW868/JA27PA1\nDelivery type: Block\nCensus date: 2027-04-08\nScheduled block date range; individual attendance days may vary."
+  },
+  {
+    "id": "cet-aw869-2027-03-08",
+    "title": "CET – AW869",
+    "start": "2027-03-08T08:00:00+08:00",
+    "end": "2027-04-09T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: AW869\nClass: AW869/JA27PA1\nDelivery type: Block\nCensus date: 2027-04-08\nScheduled block date range; individual attendance days may vary."
+  },
+  {
+    "id": "cet-ueerl0001-2027-04-12",
+    "title": "CET – UEERL0001",
+    "start": "2027-04-12T08:00:00+08:00",
+    "end": "2027-04-14T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: UEERL0001\nClass: L0001/JA27PA1\nDelivery type: Block\nCensus date: 2027-04-12\nScheduled block date range; individual attendance days may vary."
+  },
+  {
+    "id": "cet-ueere0087-2027-04-15",
+    "title": "CET – UEERE0087",
+    "start": "2027-04-15T08:00:00+08:00",
+    "end": "2027-04-19T16:00:00+08:00",
+    "visibility": "public",
+    "category": "CET",
+    "description": "Competency: UEERE0087\nClass: E0087/JA27PA1\nDelivery type: Block\nCensus date: 2027-04-15\nScheduled block date range; individual attendance days may vary."
   }
 ]
