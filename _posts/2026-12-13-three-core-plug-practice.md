@@ -2,9 +2,9 @@
 title: "Practising Three-Core Cable Termination on a 10 A Plug"
 date: 2026-12-13
 categories:
-  - journal
+  - practical
 tags:
-  - reflections
+  - wiring
   - plug-termination
 ---
 

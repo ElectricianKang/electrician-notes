@@ -2,14 +2,14 @@
 title: "Timber Practice Revisited: Driving Screws and Drilling Holes with Power Tools"
 date: 2026-12-21 00:00:00 +0900
 categories:
-  - journal
+  - practical
 tags:
-  - reflections
+  - installation
   - timber
   - power-tools
 ---
 
-[Previous post: My First Timber Drilling Practice]({{ '/journal/my-first-timber-drilling-practice/' | relative_url }})
+[Previous post: My First Timber Drilling Practice]({{ '/practical/my-first-timber-drilling-practice/' | relative_url }})
 
 After my first timber drilling practice, I wanted to get more comfortable using my drill and impact driver. This time, I made a simple practice frame shaped like a doorway. I wanted to drive countersunk screws flush with the timber, drill a hole to simulate a cable passing through a stud, and make a firm right-angle joint between an upright and the top piece.
 

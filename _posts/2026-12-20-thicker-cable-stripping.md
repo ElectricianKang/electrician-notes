@@ -1,7 +1,7 @@
 ---
 title: "Practising Cable Stripping on a Thicker Cable (1.5 mm²)"
-categories: [journal]
-tags: [reflections, cable-stripping]
+categories: [practical]
+tags: [cable-preparation, cable-stripping]
 ---
 
 A few days ago, I practised stripping flat TPS cable. It took several attempts to get used to stripping it with just a pair of pliers. Once I had a feel for it, I wanted to try something thicker, so I bought a 1.5 mm² three-core cable with a round outer sheath.

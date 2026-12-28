@@ -2,9 +2,9 @@
 title: "Driving Screws into Timber with Power Tools"
 date: 2026-12-10
 categories:
-  - journal
+  - practical
 tags:
-  - reflections
+  - installation
 ---
 
 I had very little experience with tools, especially power tools. Before starting my electrical pre-apprenticeship, I wanted to get comfortable with some of the tools I would be using. I decided to start with something simple: driving screws into timber with a cordless impact driver and drill.

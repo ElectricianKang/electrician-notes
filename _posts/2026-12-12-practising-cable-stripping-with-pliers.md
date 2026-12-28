@@ -2,9 +2,9 @@
 title: "Practising Cable Stripping with Pliers"
 excerpt: "My first attempts at stripping a three-core cable and learning how much pressure to use with combination pliers."
 categories:
-  - journal
+  - practical
 tags:
-  - reflections
+  - cable-preparation
 header:
   teaser: /assets/images/cable-stripping-practice/05.jpg
 ---
