@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Screwdrivers"
+title: "Screwdrivers: Parts, Types and Sizes"
 date: 2026-12-02
 categories:
   - tools
@@ -8,7 +8,7 @@ tags:
   - hand-tools
 ---
 
-# Screwdrivers: Parts and Types
+# Screwdrivers: Parts, Types and Sizes
 
 One of the important hand tools is a screwdriver. This is a very simple tool, but it is important.
 There are many types of screwdrivers for driving screws.
