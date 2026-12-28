@@ -1,8 +1,8 @@
 ---
 title: "How to Use a Tape Measure Accurately"
 date: 2026-12-25 00:00:00 +0800
-categories: [journal]
-tags: [self-study, tape-measure, timber]
+categories: [tools]
+tags: [hand-tools, tape-measure, timber]
 ---
 
 Measuring a piece of timber sounds simple until the tape slips, the blade runs at an angle, or a wall gets in the way. These are the techniques I want to practise so I can measure and mark more accurately.
