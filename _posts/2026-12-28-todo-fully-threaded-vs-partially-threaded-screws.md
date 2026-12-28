@@ -1,8 +1,9 @@
 ---
 title: "What's the Difference Between Fully Threaded and Partially Threaded Screws?"
 date: 2026-12-28 00:00:00 +0800
-categories: [journal]
-tags: [self-study]
+categories: [practical]
+tags: [self-study, materials-fixings]
+permalink: /journal/todo-fully-threaded-vs-partially-threaded-screws/
 ---
 
 When I started looking at timber screws, I noticed that some have threads almost all the way to the head, while others have a smooth section under the head. I wanted to know when to use each type, especially when joining two pieces of timber.

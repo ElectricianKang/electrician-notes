@@ -1,8 +1,9 @@
 ---
 title: "How to Prevent Tear-Out When Using a Hole Saw"
 date: 2026-12-28 00:00:00 +0800
-categories: [journal]
-tags: [self-study]
+categories: [practical]
+tags: [self-study, materials-fixings]
+permalink: /journal/todo-how-to-prevent-tear-out-when-using-a-hole-saw/
 ---
 
 When you drill through timber with a hole saw, the wood fibres can splinter where the saw exits. This is called **tear-out**. The timber ahead of the teeth supports the fibres as you cut, but the fibres at the back face have little support and can break away just before the saw comes through.

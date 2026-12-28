@@ -1,8 +1,9 @@
 ---
 title: "How to Repair an Incorrectly Drilled Hole in Plasterboard"
 date: 2026-12-28 00:00:00 +0800
-categories: [journal]
-tags: [self-study]
+categories: [practical]
+tags: [self-study, materials-fixings]
+permalink: /journal/todo-how-to-repair-an-incorrectly-drilled-hole-in-plasterboard/
 ---
 
 Sometimes I drill a hole in plasterboard and realise it’s too small or in the wrong spot. If the centre is right, I can enlarge the hole using the original opening as a guide. If the centre needs to move, I can patch the hole and start again.
