@@ -1,8 +1,8 @@
 ---
 title: "Pilot Holes in Timber"
 date: 2026-12-21 00:00:00 +0800
-categories: [journal]
-tags: [self-study, timber, pilot-holes]
+categories: [practical]
+tags: [installation, timber, pilot-holes]
 ---
 
 Drilling a pilot hole makes it easier to drive a screw into timber and helps it start exactly where I marked it. In softwood, I can sometimes drive a screw directly. In hardwood, I find it much harder to start the screw accurately without pre-drilling, so I make a pilot hole first.
