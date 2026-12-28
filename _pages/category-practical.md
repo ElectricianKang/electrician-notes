@@ -178,7 +178,7 @@ classes: wide
      Practical Topics
 ===================================== -->
 
-{% assign topics = "cable-preparation|Cable Preparation|Cable stripping, cutting and conductor preparation;wiring|Wiring & Connections|Switches, outlets, terminals and wiring techniques;installation|Installation Practice|Mounting, rough-in, fit-off and installation skills;testing|Testing & Inspection|Continuity, polarity and electrical testing" | split: ";" %}
+{% assign topics = "cable-preparation|Cable Preparation|Cable stripping, cutting and conductor preparation;wiring|Wiring & Connections|Switches, outlets, terminals and wiring techniques;installation|Installation Practice|Mounting, rough-in, fit-off and installation skills;testing|Testing & Inspection|Continuity, polarity and electrical testing;materials-fixings|Materials & Fixings|Timber, plasterboard, screws, anchors and other construction materials" | split: ";" %}
 
 {% for topic in topics %}
 

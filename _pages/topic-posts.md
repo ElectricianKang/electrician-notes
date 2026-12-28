@@ -189,7 +189,8 @@ document.addEventListener("DOMContentLoaded", function () {
         "cable-preparation": "Cable Preparation",
         "wiring": "Wiring & Connections",
         "installation": "Installation Practice",
-        "testing": "Testing & Inspection"
+        "testing": "Testing & Inspection",
+        "materials-fixings": "Materials & Fixings"
       }
     },
     "journal": {
