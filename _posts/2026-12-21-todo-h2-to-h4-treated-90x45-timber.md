@@ -1,8 +1,8 @@
 ---
 title: "Timber Treatment Grades in Australia — H1 to H6"
 date: 2026-12-21 00:00:00 +0800
-categories: [journal]
-tags: [self-study, timber]
+categories: [practical]
+tags: [materials-fixings, timber]
 ---
 
 When I was choosing 90 × 45 mm timber for my practice frame, I noticed that the same size of timber came with different labels, such as H2 and H3. These labels describe the conditions the timber has been treated for. The dimensions tell me its size, while a structural grade such as MGP10 tells me about its structural properties.
